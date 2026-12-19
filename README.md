@@ -1,4 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1f2937&height=160&section=header&text=Jefferson%20Bonamim&fontSize=42&fontColor=ffffff&desc=Data%20Engineer%20%26%20DataOps%20Specialist%20%7C%20Data%20Governance%20Coordinator&descSize=16&descAlignY=72" width="100%" alt="Jefferson Bonamim" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1f2937&height=160&section=header&text=Jefferson%20Bonamim&fontSize=42&fontColor=ffffff&fontAlignY=40" width="100%" alt="Jefferson Bonamim" />
+
+<h3 align="center">Data Engineer &amp; DataOps Specialist | Data Governance Coordinator</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/bonamim"><img src="https://img.shields.io/badge/LinkedIn-bonamim-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>

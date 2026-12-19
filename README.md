@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1f2937&height=160&section=header&text=Jefferson%20Bonamim&fontSize=42&fontColor=ffffff&desc=Data%20engineer%20%7C%20governance%20as%20code&descSize=18&descAlignY=72" width="100%" alt="Jefferson Bonamim" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1f2937&height=160&section=header&text=Jefferson%20Bonamim&fontSize=42&fontColor=ffffff&desc=Data%20Engineer%20%26%20DataOps%20Specialist%20%7C%20Data%20Governance%20Coordinator&descSize=16&descAlignY=72" width="100%" alt="Jefferson Bonamim" />
 
 <p align="center">
   <a href="https://linkedin.com/in/bonamim"><img src="https://img.shields.io/badge/LinkedIn-bonamim-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -49,12 +49,5 @@ Contracts, quality, masking and lineage that run in the pipeline, not in a slide
 ![SQLMesh](https://img.shields.io/badge/SQLMesh-since%202026-1f2937?style=flat-square)
 
 <sub>Also used: Azure, Looker, Superset, DataHub, Atlan, Streamlit, GitHub Actions, GitLab CI, Jenkins</sub>
-
-### 📊 GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bonamim&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true" height="150" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bonamim&layout=compact&theme=github_dark&hide_border=true" height="150" alt="Top languages" />
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,100:0e75b6&height=80&section=footer" width="100%" alt="" />
